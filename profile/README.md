@@ -1,12 +1,17 @@
 <p align="center"><img src="https://raw.githubusercontent.com/OpenThinRdp/openthinrdp/main/docs/logo.png" alt="OpenThinRDP" width="360"></p>
 
-<p align="center"><b>Free tools for Windows Remote Desktop: reuse the computers you have, and know what is broken before your users call.</b></p>
+<h3 align="center">Your users just want to sign in. Your budget just wants to stop bleeding.</h3>
+
+<p align="center">A licence per device every year, a management server to keep alive, frozen screens on the Wi-Fi, users who call before you know what broke. We had all of it, so we built the way out, and we run it every working day.</p>
 
 | | |
 |---|---|
-| **[OpenThinRDP](https://github.com/OpenThinRdp/openthinrdp)** | The free thin client OS for Windows Remote Desktop. Turns a PC, an old laptop or a used thin client (Dell Wyse, HP, Fujitsu Futro) into a locked-down terminal that opens your Windows desktop: one PC at home, or a whole office on a domain with RDS, VDI and RD Connection Brokers. RDP over UDP, USB and webcams, signed updates with a way back. Open source (GPLv3), no licence per device. **[Download the ISO](https://github.com/OpenThinRdp/openthinrdp/releases/latest)** |
-| **[OpenThinRDP Manager](https://github.com/OpenThinRdp/openthinrdp-manager)** | A free health center for the servers behind the desktops: Hyper-V and failover clusters, Proxmox, vSphere, Remote Desktop, Citrix, Active Directory, SQL Server, Veeam, Dell iDRAC and certificates, in one window with no agent. It also manages a fleet of OpenThinRDP thin clients. **[Download](https://github.com/OpenThinRdp/openthinrdp-manager/releases/latest)** |
+| **[OpenThinRDP](https://github.com/OpenThinRdp/openthinrdp)** | **The first open source thin client with RDP over UDP.** Turns a PC, an old laptop or a used thin client (Dell Wyse, HP, Fujitsu Futro) into a terminal that opens your Windows desktop in seconds, and keeps moving where others freeze. One PC at home or a whole office with RDS and VDI. No licence per device, ever. **[Download the ISO](https://github.com/OpenThinRdp/openthinrdp/releases/latest)** |
+| **[OpenThinRDP Manager](https://github.com/OpenThinRdp/openthinrdp-manager)** | **Know what is broken before your users call.** Hyper-V and clusters, Proxmox, vSphere, Remote Desktop, Citrix, Active Directory, SQL Server, Veeam and certificates in one window, with no agent. It runs the whole thin client fleet and writes the stick already set up for your site. **[Download](https://github.com/OpenThinRdp/openthinrdp-manager/releases/latest)** |
+| **[OpenThinRDP Assistant](https://github.com/OpenThinRdp/openthinrdp-manager/releases?q=assistant)** | **At home, two clicks.** Prepares your Windows PC for Remote Desktop and writes the stick already pointed at it: boot the old laptop, sign in, done. |
 
-**Start here:** [the website](https://openthinrdp.github.io/) · [at home with one PC](https://openthinrdp.github.io/home.html) · [getting started in the office](https://openthinrdp.github.io/getting-started.html) · [FAQ](https://openthinrdp.github.io/faq.html) · [discussions](https://github.com/OpenThinRdp/openthinrdp/discussions)
+<p align="center"><b>1,700+ downloads</b> · <b>39 models</b> already running it · <b>399 updates, 0 failed</b> on a fleet in production</p>
 
-Built and run every day by the IT team of the company where it is in production, in the open. Reports from other hardware are the most useful help.
+**Start here:** [the website](https://openthinrdp.github.io/) · [at home with one PC](https://openthinrdp.github.io/home.html) · [in the office](https://openthinrdp.github.io/getting-started.html) · [FAQ](https://openthinrdp.github.io/faq.html) · [discussions](https://github.com/OpenThinRdp/openthinrdp/discussions)
+
+Free, with no sales call, no trial that expires and no account. If it saves you money, **[support it on Liberapay](https://liberapay.com/Ceschi-Ops)** or [PayPal](https://paypal.me/openthinrdp): it pays for the hardware we test on.

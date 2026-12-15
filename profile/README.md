@@ -14,4 +14,4 @@
 
 **Start here:** [the website](https://openthinrdp.github.io/) · [at home with one PC](https://openthinrdp.github.io/home.html) · [in the office](https://openthinrdp.github.io/getting-started.html) · [FAQ](https://openthinrdp.github.io/faq.html) · [discussions](https://github.com/OpenThinRdp/openthinrdp/discussions)
 
-Free, with no sales call, no trial that expires and no account. If it saves you money, **[support it on Liberapay](https://liberapay.com/Ceschi-Ops)** or [PayPal](https://paypal.me/openthinrdp): it pays for the hardware we test on.
+Free, with no sales call, no trial that expires and no account. If it saves you money, **[support it on Liberapay](https://liberapay.com/Ceschi-Ops)** or [PayPal](https://paypal.me/openthinrdp): it buys the used thin clients and devices we test on, keeps the build and test machines running and funds the work upstream in FreeRDP.
